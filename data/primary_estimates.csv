@@ -1,0 +1,5 @@
+report_no,label,stratum,events,denominator,undetermined_events,source_note,proportion,ci95_lower,ci95_upper,source_artifact
+4,Asnaes–Paaske 1980 | sistematis,A,23,568,NA,Use No.4 once; No.16 systematic 807 and 23/568 are exact duplicate.,0.0404929577464789,0.0258392769108622,0.0601418561141321,deliverables/synthesis/StudySpecific_v01.00_DERIVED_20261004/study_specific_estimates.csv
+16,Asnaes–Paaske 1979 | polisi,B,20,173,NA,Disjoint from No.4; do not also use mixed No.16 43/741.,0.115606936416185,0.0720639059289977,0.172887438266681,deliverables/synthesis/StudySpecific_v01.00_DERIVED_20261004/study_specific_estimates.csv
+17,Virkkunen 1975 | Helsinki,B,20,373,1,Conditional B; one natural-to-undetermined case separate.,0.0536193029490617,0.0330560257848466,0.0815983231069525,deliverables/synthesis/StudySpecific_v01.00_DERIVED_20261004/study_specific_estimates.csv
+24,Huh 2013 | Busan,B,12,127,5,"Conditional B; source population 3,114 is not the effect denominator.",0.094488188976378,0.0497821433315902,0.159235335711228,deliverables/synthesis/StudySpecific_v01.00_DERIVED_20261004/study_specific_estimates.csv

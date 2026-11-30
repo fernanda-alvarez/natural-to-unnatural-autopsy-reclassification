@@ -1,0 +1,5 @@
+report_no,stratum,initial_natural,remain_natural,accident,suicide,homicide,other_or_unmapped_nonnatural,undetermined,total_nonnatural,state,source_artifact
+4,A,568,545,8,15,0,0,0,23,Derived women+men; source zeros supported by exhaustive matrix,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv
+16,B,173,153,13,7,0,0,0,20,Police-only subset; source zeros supported by exhaustive matrix,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv
+17,B,373,352,19,1,0,0,1,20,Primary table rechecked 20261005,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv
+24,B,127,110,,,,12,5,12,12 nonnatural retained aggregated; 7 accident/3 suicide/2 trauma without manner subtype only in narrative,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv

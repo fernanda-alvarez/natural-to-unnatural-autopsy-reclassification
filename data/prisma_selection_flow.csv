@@ -1,0 +1,13 @@
+stage,step,count,notes
+Identification,Records identified via MEDLINE (PubMed),320,Executed 2026-09-27; locked corpus
+Identification,Records identified via Google Scholar (Publish or Perish v8),818,Executed 2026-09-26; locked corpus
+Identification,Records identified via ScienceDirect,51,Executed 2026-09-26; locked corpus
+Identification,Total records imported to Rayyan (Review ID 2293367),1189,Out-of-scope 2026-10-07 NCBI E-utilities test run (310 records) excluded
+Identification,Duplicate records removed prior to screening,25,"108 candidate pairs reviewed under blinded dual review (25 deleted, 51 merged, 32 distinct)"
+Screening,Unique records screened (title and abstract),1164,Blinded dual screening by Fitranda Taslim & Azizah Rayya
+Screening,Records excluded at title/abstract stage,1136,"0 undecided, 0 maybe"
+Retrieval,Reports sought for full-text retrieval,28,Full-text retrieval audit in evidence/fulltext/20260928_included28_ta/
+Retrieval,Reports not retrieved,6,Full text unavailable after institutional/interlibrary inquiry; not assessed at full text
+Eligibility,Reports assessed for eligibility at full text,22,Full-text paired-pathway eligibility assessment
+Eligibility,Reports excluded at full text with reasons,9,E1 wrong population (1); E3 no paired MOD (3); E4 wrong index/scope (3); E5 wrong comparator (1); E7 non-complete reference (1)
+Included,Reports included in systematic review,13,4 independent primary cohorts + 9 secondary/contextual reports

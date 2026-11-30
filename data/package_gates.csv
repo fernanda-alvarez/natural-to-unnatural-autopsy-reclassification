@@ -1,0 +1,12 @@
+gate,status,note
+Search-stage status,Closed (2026-10-07),Complete 16/16 PRISMA-S documentation archived; out-of-scope 2026-10-07 NCBI test run excluded.
+Rayyan screening & PRISMA 2020 flow,Complete (2026-10-18),"Review ID 2293367 reconciled: 1,189 imported -> 1,164 screened -> 28 sought -> 6 not retrieved -> 22 assessed -> 9 excluded -> 13 included."
+Six unavailable full-text reports,Disposition closed,Classified as PRISMA 2020 reports not retrieved (n=6); not assessed at full text.
+Extraction (v01.07) & QUADAS-2 (v01.04),Author-approved consensus,Review lead (Fitranda Kusiyanto Taslim) reviewed and approved final extraction and QUADAS-2 judgments; initial layers preserved.
+Primary estimates & sensitivity,Complete (no pooling),Four cohort-specific exact binomial 95% CIs; post hoc composite endpoint sensitivity kept separate.
+GRADE certainty & reporting bias,Complete,"Stratum A graded Low certainty; Stratum B, undetermined, and composite graded Very Low certainty; qualitative reporting bias documented."
+OSF registration & public protocol,Accepted & public,OSF Registries record g2ydf (https://osf.io/g2ydf/overview; Accepted 2026-09-25); Amendments Log (AMD-01–AMD-06) archived.
+Reporting checklists (Audit v01.05),80/80 Documented (100%),"PRISMA 2020 (42/42), PRISMA Abstracts (12/12), adapted SWiM (10/10), and PRISMA-S (16/16) all documented against manuscript v01.09."
+Supplementary DOCX visual render,Verified via Word COM PDF,SupplementaryMethods_v01.03 exported to PDF via Microsoft Word COM and verified with pypdf.
+Zotero live library sync,Open operational item,8 corrected references are embedded in manuscript v01.09 Word fields; live Zotero library sync pending before interactive Word Refresh.
+Target journal formatting,Open submission step,"Package is currently journal-neutral; adapt manuscript and cover letter to selected journal (e.g., IJLM or FSI)."
