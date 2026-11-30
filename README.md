@@ -1,5 +1,8 @@
 # Changes from Natural to Unnatural Manner of Death After Complete Forensic Autopsy
 
+[![Reproducibility Check](https://github.com/fitrandakt/natural-to-unnatural-autopsy-reclassification/actions/workflows/reproduce.yml/badge.svg)](https://github.com/fitrandakt/natural-to-unnatural-autopsy-reclassification/actions/workflows/reproduce.yml)
+[![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
+
 **Reproducibility Data, Code, and Reporting Archive**
 
 - **Authors:** Fitranda Kusiyanto Taslim\*, Azizah Rayya Kartiko Putri, Fatimah Syahar Banu, Aisyi, Muhammad Afiful Jauhani  

@@ -1,0 +1,13 @@
+# Generated R reproduction outputs
+analysis_output/
+
+# R / RStudio local artifacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
