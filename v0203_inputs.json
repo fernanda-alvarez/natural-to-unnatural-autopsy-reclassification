@@ -38,22 +38,25 @@
       294
     ]
   ],
-  "baseline_included_reports": 13,
-  "pubmed": {
-    "identified": 587,
-    "previous": 320,
-    "screened": 267,
-    "excluded_title_abstract": 211,
-    "sought": 56,
-    "not_retrieved": 23,
-    "assessed": 33,
-    "excluded_full_text": 31,
-    "included": 2
+  "databases": {
+    "pubmed": 587,
+    "google_scholar": 818,
+    "sciencedirect": 51,
+    "identified": 1456,
+    "duplicates_removed": 25,
+    "screened": 1431,
+    "excluded_title_abstract": 1347,
+    "sought": 84,
+    "not_retrieved": 29,
+    "assessed": 55,
+    "excluded_full_text": 40,
+    "included": 15
   },
-  "supplementary": {
+  "other_methods": {
     "sought": 7,
     "not_retrieved": 2,
     "assessed": 5,
+    "excluded_full_text": 0,
     "included": 5
   },
   "total_included_reports": 20

@@ -19,17 +19,20 @@ def solve_increasing_tail(n, k, target):
     return (lower + upper) / 2
 
 data = json.loads(SOURCE.read_text(encoding="utf-8"))
-pubmed = data["pubmed"]
-other = data["supplementary"]
-assert pubmed["identified"] - pubmed["previous"] == pubmed["screened"]
-assert pubmed["screened"] - pubmed["excluded_title_abstract"] == pubmed["sought"]
-assert pubmed["sought"] - pubmed["not_retrieved"] == pubmed["assessed"]
-assert pubmed["assessed"] - pubmed["excluded_full_text"] == pubmed["included"]
-assert other["sought"] - other["not_retrieved"] == other["assessed"] == other["included"]
-assert data["baseline_included_reports"] + pubmed["included"] + other["included"] == data["total_included_reports"]
+db = data["databases"]
+oth = data["other_methods"]
+assert db["pubmed"] + db["google_scholar"] + db["sciencedirect"] == db["identified"]
+assert db["identified"] - db["duplicates_removed"] == db["screened"]
+assert db["screened"] - db["excluded_title_abstract"] == db["sought"]
+assert db["sought"] - db["not_retrieved"] == db["assessed"]
+assert db["assessed"] - db["excluded_full_text"] == db["included"]
+assert oth["sought"] - oth["not_retrieved"] == oth["assessed"]
+assert oth["assessed"] - oth["excluded_full_text"] == oth["included"]
+assert db["included"] + oth["included"] == data["total_included_reports"]
 
-print("v02.03 (AMD-09) selection totals verified:", data["total_included_reports"], "included full-text reports.")
-print("Incremental PubMed unretrieved reports:", f"{pubmed['not_retrieved']}/{pubmed['sought']} ({pubmed['not_retrieved']/pubmed['sought']:.1%})")
+print("Unified v02.03 PRISMA totals verified:", data["total_included_reports"], "included full-text reports.")
+print("Database flow:", f"{db['identified']} identified -> {db['screened']} screened -> {db['sought']} sought -> {db['assessed']} assessed -> {db['included']} included")
+print("Other methods:", f"{oth['sought']} sought -> {oth['assessed']} assessed -> {oth['included']} included")
 print("Exact two-sided 95% Clopper-Pearson intervals (no pooled estimate):")
 for cohort, stratum, events, n in data["cohorts"]:
     lower = solve_increasing_tail(n, events, 0.025) if events else 0.0
