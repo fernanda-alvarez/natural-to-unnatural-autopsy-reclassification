@@ -3,3 +3,5 @@ report_no,stratum,initial_natural,remain_natural,accident,suicide,homicide,other
 16,B,173,153,13,7,0,0,0,20,Police-only subset; source zeros supported by exhaustive matrix,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv
 17,B,373,352,19,1,0,0,1,20,Primary table rechecked 20261005,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv
 24,B,127,110,,,,12,5,12,12 nonnatural retained aggregated; 7 accident/3 suicide/2 trauma without manner subtype only in narrative,deliverables/synthesis/Expanded_v01.00_DERIVED_20261005/initial_natural_transitions.csv
+C01,C,379,309,,,,55,15,55,Todt 2011 dissertation (Hannover 1998-2007): 309 derived remain natural; 55 unnatural; 15 undetermined.,08_AMD07_Review_Update/evidence/eligibility_adjudication/AMD07_StratumC_Synthesis_and_Closure_20261202.md
+C04,C,294,246,,,,44,4,44,Stobbe et al. 2024 Figure 3 (Greifswald 2013-2022): 246 remain natural; 44 unnatural; 4 undetermined.,08_AMD07_Review_Update/evidence/eligibility_adjudication/AMD07_StratumC_FullText_Adjudication_20261201.md
