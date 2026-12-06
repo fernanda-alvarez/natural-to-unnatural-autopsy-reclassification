@@ -1,0 +1,60 @@
+{
+  "snapshot": "v02.03",
+  "cohorts": [
+    [
+      "Copenhagen systematic",
+      "A",
+      23,
+      568
+    ],
+    [
+      "Copenhagen police subset",
+      "B",
+      20,
+      173
+    ],
+    [
+      "Helsinki",
+      "B",
+      20,
+      373
+    ],
+    [
+      "Busan",
+      "B",
+      12,
+      127
+    ],
+    [
+      "Hannover",
+      "C",
+      55,
+      379
+    ],
+    [
+      "Greifswald",
+      "C",
+      44,
+      294
+    ]
+  ],
+  "baseline_included_reports": 13,
+  "pubmed": {
+    "identified": 587,
+    "previous": 320,
+    "screened": 267,
+    "excluded_title_abstract": 211,
+    "sought": 56,
+    "not_retrieved": 23,
+    "assessed": 33,
+    "excluded_full_text": 31,
+    "included": 2
+  },
+  "supplementary": {
+    "sought": 7,
+    "not_retrieved": 2,
+    "assessed": 5,
+    "included": 5
+  },
+  "total_included_reports": 20
+}

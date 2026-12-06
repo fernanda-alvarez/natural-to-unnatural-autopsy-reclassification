@@ -1,0 +1,17 @@
+(
+  (
+    ("Autopsy"[Mesh] OR autops*[tiab] OR necrops*[tiab] OR "necropsy"[tiab] OR "medicolegal autopsy"[tiab] OR "forensic autopsy"[tiab] OR "postmortem dissection"[tiab] OR postmortem[tiab] OR "post-mortem"[tiab] OR Obduktion*[tiab] OR Obduktion*[tt])
+    AND
+    ("external examination"[tiab] OR "external postmortem examination"[tiab] OR "external post-mortem examination"[tiab] OR "postmortem external examination"[tiab] OR "external body examination"[tiab] OR "external inspection"[tiab] OR "postmortem inspection"[tiab] OR "post-mortem inspection"[tiab] OR "death scene investigation"[tiab] OR "death scene examination"[tiab] OR "death certification"[tiab] OR "medicolegal examination"[tiab] OR "medico-legal examination"[tiab] OR Leichenschau*[tt] OR ("view"[tiab] AND "grant"[tiab]))
+    AND
+    ("Cause of Death"[Mesh] OR "cause of death"[tiab] OR "manner of death"[tiab] OR "mode of death"[tiab] OR "death classification"[tiab] OR natural[tiab] OR unnatural[tiab] OR nonnatural[tiab] OR "non-natural"[tiab] OR "presumed natural death"[tiab:~0] OR "apparent natural death"[tiab:~0] OR "sudden death"[tiab] OR "non-natural death"[tiab] OR "external cause"[tiab] OR "violent death"[tiab] OR reclassif*[tiab] OR discrep*[tiab] OR concordan*[tiab] OR agreement[tiab] OR disagreement*[tiab] OR misclassif*[tiab] OR "misclassification"[tiab] OR "diagnostic yield"[tiab] OR "diagnostic revision"[tiab] OR Todesart*[tt])
+  )
+  OR
+  (
+    ("Cremation"[Mesh] OR cremat*[tiab] OR Feuerbestattung*[tt])
+    AND
+    ("external examination"[tiab] OR "external postmortem"[tiab] OR "external post-mortem"[tiab] OR "postmortem external examination"[tiab] OR "post-mortem external examination"[tiab] OR "postmortem examination"[tiab] OR "post-mortem examination"[tiab] OR "postmortem inspection"[tiab] OR "death certification"[tiab] OR "Death Certificates"[Mesh] OR Leichenschau*[tt] OR Todesart*[tt])
+  )
+  OR Feuerbestattungsleichenschau*[tt]
+  OR Kremationsleichenschau*[tt]
+)

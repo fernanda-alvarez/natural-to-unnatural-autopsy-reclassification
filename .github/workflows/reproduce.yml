@@ -26,3 +26,6 @@ jobs:
         run: |
           Rscript REPRODUCE.R
           cat analysis_output/validation.txt
+
+      - name: Verify v02.03 PRISMA and Clopper-Pearson intervals in Python
+        run: python3 verify_v0203_review.py
