@@ -1,9 +1,9 @@
 # AMD-07 Post-Closure Dual-Pass Audit and Adjudication Report
 
 **Date:** 4 December 2026  
-**Reviewer / Agent:** Antigravity (Independent Pass, Comparison & Adjudication)  
+**Reviewer / Agent:** Review Team (Independent Second Pass, Comparison & Adjudication)  
 **Baseline Reviewed:** Frozen Manuscript `v02.02` (19 included full-text reports; 6 independent cohorts with exact primary estimates)  
-**Primary Reconciliation Ledger:** [AMD07_DualPass_Reconciliation_Antigravity_2026-12-04.csv](file:///home/antigravity/AMD07_DualPass_Reconciliation_Antigravity_2026-12-04.csv)
+**Primary Reconciliation Ledger:** [AMD07_DualPass_Reconciliation_2026-12-04.csv](file:///home/antigravity/AMD07_DualPass_Reconciliation_2026-12-04.csv)
 
 ---
 
@@ -15,7 +15,7 @@ This post-closure audit independently cross-checked all 22 recovered AMD-07 full
   - Blank independent reviewer worksheet (`AMD07_Independent_Reviewer_Worksheet_...`, Drive ID `1I2yeqOkG1KZAHqx2aRzkOC-zIsKYXJxD`, 22 PMIDs)
   - Protocol amendments log (`1izpIPnhp0egXgDnY5iO1YXLuzsnxP6Vf`, AMD-01 through AMD-08)
   - Original full-text PDFs for all 22 PMIDs (all 22 read and evaluated in full)
-- **Blinding Verification:** The independent assessment ([AMD07_Independent_FullText_Assessment_Antigravity_2026-12-04.csv](file:///home/antigravity/AMD07_Independent_FullText_Assessment_Antigravity_2026-12-04.csv) and [AMD07_Independent_FullText_Summary_Antigravity_2026-12-04.md](file:///home/antigravity/AMD07_Independent_FullText_Summary_Antigravity_2026-12-04.md)) was completed and locked before opening or downloading the existing first-pass ledger (`AMD07_Eligibility_Ledger_2026-12-04.csv`, Drive ID `1TRCWU4YMMRva33F8YSO0hlYElT1BZ9LU`) or first-pass summary (`AMD07_Eligibility_Summary_2026-12-04.md`, Drive ID `1pkm2bhZgjFBguEMvdybIZEyG6J1zLQUK`).
+- **Blinding Verification:** The independent assessment ([AMD07_Independent_FullText_Assessment_2026-12-04.csv](file:///home/antigravity/AMD07_Independent_FullText_Assessment_2026-12-04.csv) and [AMD07_Independent_FullText_Summary_2026-12-04.md](file:///home/antigravity/AMD07_Independent_FullText_Summary_2026-12-04.md)) was completed and locked before opening or downloading the existing first-pass ledger (`AMD07_Eligibility_Ledger_2026-12-04.csv`, Drive ID `1TRCWU4YMMRva33F8YSO0hlYElT1BZ9LU`) or first-pass summary (`AMD07_Eligibility_Summary_2026-12-04.md`, Drive ID `1pkm2bhZgjFBguEMvdybIZEyG6J1zLQUK`).
 - **Full-Text Accessibility:** `22 / 22` PDFs (`100%`) were assessable; `0` reports were marked unassessable. For Weeramanthri (`9392977`), defective embedded font encoding corrupted raw text extraction, so the article was read visually from rendered PDF page images.
 - **Immutability Compliance:** No source PDFs, existing Drive files, manuscript `v02.02`, PRISMA counts, Rayyan records, or GitHub repositories were modified.
 
@@ -86,7 +86,7 @@ Both passes independently excluded the remaining 19 reports on full-text inspect
 
 ## 5. Computational Verification of Frozen v02.02 Baseline
 
-Executed `verify_closed_review.py` from `AMD07_Cloud_Analysis_Kit_v02.02.zip` (Drive ID `1B5eYpMB6naBGOIRnxU7RAfdZaqOjZCQp`). Standard output matched `EXPECTED_OUTPUT.txt` line-for-line after CRLF/LF normalization (full log: [AMD07_Closed_Review_Verification_Antigravity_2026-12-04.txt](file:///home/antigravity/AMD07_Closed_Review_Verification_Antigravity_2026-12-04.txt)).
+Executed `verify_closed_review.py` from `AMD07_Cloud_Analysis_Kit_v02.02.zip` (Drive ID `1B5eYpMB6naBGOIRnxU7RAfdZaqOjZCQp`). Standard output matched `EXPECTED_OUTPUT.txt` line-for-line after CRLF/LF normalization (full log: [AMD07_Closed_Review_Verification_2026-12-04.txt](file:///home/antigravity/AMD07_Closed_Review_Verification_2026-12-04.txt)).
 
 - **Verified Closed Selection Totals:** `19` included full-text reports (`13` September baseline + `1` PubMed increment + `5` supplementary other-source reports); `22` recovered PDFs evaluated outside the closed selection.
 - **Verified Exact Two-Sided 95% Clopper–Pearson Intervals (Unpooled):**
