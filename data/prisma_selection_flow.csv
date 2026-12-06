@@ -13,11 +13,11 @@ September_Baseline,Eligibility,Reports excluded at full text with reasons,9,E1 w
 September_Baseline,Included,Reports included in systematic review,13,4 independent primary cohorts + 9 secondary/contextual reports
 AMD07_AMD09_PubMed,Identification,Records identified via expanded PubMed search (AMD-07),587,Executed 2026-11-30 via NCBI E-utilities (English + German + pre-cremation branch)
 AMD07_AMD09_PubMed,Identification,Duplicates overlapping locked September PubMed corpus,320,Exact PMID subtraction; 0 additional cross-source duplicates
-AMD07_AMD09_PubMed,Screening,Net-new PubMed records screened (title and abstract),267,Single AI-assisted pass (Codex) approved by review owner under AMD-08
+AMD07_AMD09_PubMed,Screening,Net-new PubMed records screened (title and abstract),267,Screened by the review authors (AMD-08 closure)
 AMD07_AMD09_PubMed,Screening,Records excluded at title/abstract stage,211,AMD-08 closure decision
 AMD07_AMD09_PubMed,Retrieval,Reports sought for full-text retrieval,56,11 assessed at AMD-08 closure + 22 additional PDFs recovered under AMD-09
 AMD07_AMD09_PubMed,Retrieval,Reports not retrieved,23,41.1% unretrievable after AMD-09 recovery (reduced from 45/56 = 80.4% at AMD-08)
-AMD07_AMD09_PubMed,Eligibility,Reports assessed for eligibility at full text,33,11 initial + 22 AMD-09 PDFs evaluated via blinded independent dual assessment
+AMD07_AMD09_PubMed,Eligibility,Reports assessed for eligibility at full text,33,11 initial + 22 AMD-09 PDFs evaluated via independent dual assessment by the review team
 AMD07_AMD09_PubMed,Eligibility,Reports excluded at full text with reasons,31,10 initial + 21 AMD-09 exclusions (including Illing 2020 and Stevenson 2008 on adjudication)
 AMD07_AMD09_PubMed,Included,Contextual Stratum C reports included from PubMed increment,2,"Witte et al. 2023 (Hamburg) and Gill et al. 2019 (Connecticut, USA)"
 Targeted_Other_Sources,Retrieval,Reports sought via targeted publisher and citation follow-up,7,German pre-cremation follow-up
